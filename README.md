@@ -14,6 +14,7 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 1.Open autodesk fusion 360, select a new project, choose part design.
 
 2.Select create sketch , and choose front view to draw .
+<img width="1203" height="1360" alt="image" src="https://github.com/user-attachments/assets/b783cad8-49dd-446a-b619-eeb60a059f95" />
 
 3.Draw a rectangle with the dimensions of 100 mm x 50 mm.
 
@@ -24,6 +25,7 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 6.Draw a circle with a diameter of 50mm .
 
 7.Click on the finish sketch icon and extrude the circle to 20mm.
+<img width="146" height="103" alt="Screenshot 2026-11-16 205921" src="https://github.com/user-attachments/assets/40a7b9bf-fea2-47ff-99d9-a99ca9fd6968" />
 
 8.Now , click on the top view of the structure and choose the create sketch icon.
 
@@ -39,11 +41,13 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
 14.Now , click on the finish sketch option and extrude all the structures ( the square , rectangle and the circle ) to 5 mm , 10 mm, and 5mm respectively.
 
-15.Select the chamfer option from the modify menu , choose the upper horizontal edge of the rectangle with the dimensions of 30 mm x 10 mm , chamfer it by bringing the arrow downwards . 
+15.Select the chamfer option from the modify menu , choose the upper horizontal edge of the rectangle with the dimensions of 30 mm x 10 mm , chamfer it by bringing the arrow downwards . <img width="1600" height="1154" alt="image" src="https://github.com/user-attachments/assets/05c9787b-abd7-402f-b7f5-30ba98c18e55" />
+
 
 16.Hereby the 3D model is successfully done and save this project .
 
 17.Now , click on the design icon , choose the “From Design“ option from the drawing icon .
+<img width="1365" height="1600" alt="image" src="https://github.com/user-attachments/assets/c888fb46-6389-4022-b127-c554bebea7a9" />
 
 18.Choose the ratio 1:0.9 and draw all the required linear , radial , diametrical and angular dimensions and save the drawing.
 
